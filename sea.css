@@ -1,0 +1,22 @@
+/* sea.css — Sea export board additions (loaded after board.css). 10-column table. */
+.t-lcl{background:#e6e8f8;color:var(--fei-navy)}
+.t-fcl{background:var(--fei-teal-tint);color:var(--fei-teal-dark)}
+.sea-table td:nth-child(n){min-width:0}
+.sea-table td .cv{overflow-wrap:anywhere}
+.sea-table .lane-code{white-space:normal}
+.sea-table td .mono-sub{display:block;font-family:var(--fei-font-sans);margin-top:3px}
+.sea-table .risk{color:#9b1c1c;font-weight:600}
+.sea-table .chip-sub{display:block;margin-top:4px;font-size:.6875rem;color:var(--fei-text-muted);white-space:normal}
+@media (min-width:768px){
+  .sea-table{min-width:1240px}
+  .sea-table td:nth-child(1){min-width:140px}
+  .sea-table td:nth-child(2){min-width:84px}
+  .sea-table td:nth-child(3){min-width:84px}
+  .sea-table td:nth-child(4){min-width:110px}
+  .sea-table td:nth-child(5){min-width:78px}
+  .sea-table td:nth-child(6){min-width:170px}
+  .sea-table td:nth-child(7){min-width:130px}
+  .sea-table td:nth-child(8){min-width:130px}
+  .sea-table td:nth-child(9){min-width:112px}
+  .sea-table td:nth-child(10){min-width:190px}
+}
