@@ -1,0 +1,12 @@
+{
+  "denylist": [
+    "example customer",
+    "example person"
+  ],
+  "rewrites": [
+    {
+      "find": "ExamplePerson",
+      "replace": "CoLoaderX"
+    }
+  ]
+}
